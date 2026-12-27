@@ -1,22 +1,31 @@
 <img align="right" src="art/icon.png" width="144" alt="A mead hall standing on one post">
 
-# OathforgeNoLimitBuild
+# Oathforge No Limit Build
 
-**One post. An entire mead hall.** Build over a fjord, up through the pines, or out from a cliff. Every connected beam stays blue under the hammer. Cut the last support and the detached section comes down.
+**One post can hold up an entire mead hall.**
+
+Build a tower above the pines, a longhouse on a cliff, or a bridge across a fjord. Every connected beam stays blue under the hammer, no matter how high or far you build.
 
 **Version 1.0.0** · Valheim · BepInEx · [Build from source](BUILD.md) · [Changelog](CHANGELOG.md)
 
 ## How it works
 
-The mod follows physical connections between supporting pieces until it reaches terrain or another solid anchor. A bridge can stand from either bank. A ring of beams floating by itself can't. Normal placement rules, material costs, workbenches, wards, repairs and damage still apply. Connected blue pieces pass the weak-support snow check.
+**Keep one connection to solid ground.** A bridge anchored on both banks stays up if you remove one end. Cut the last connection to terrain or another solid anchor and the detached span collapses. A floating ring of beams can't support itself.
+
+Normal placement rules, material costs, workbenches, wards, repairs and damage still apply. Connected blue pieces pass the weak-support snow check.
 
 The effect is automatic on new and existing player builds. World-generated ruins keep their normal behavior. No settings, commands or other Oathforge mods are required.
 
 ## Install
 
-1. Install BepInExPack Valheim 5.4.2360.
-2. With Valheim closed, import `OathforgeNoLimitBuild-1.0.0.zip` in your mod manager or put `OathforgeNoLimitBuild.dll` in `BepInEx/plugins`. Keep only one copy of the mod. GitHub's **Download ZIP** contains source files. To create the installable ZIP, follow the [build guide](BUILD.md).
-3. For shared worlds, install the same version on the server or host and every player's client. An unmodded owner can apply normal collapse rules.
+Close Valheim and install BepInExPack Valheim 5.4.2360. Choose one installation method.
+
+- **Mod manager** — Import `OathforgeNoLimitBuild-1.0.0.zip` into your Valheim profile.
+- **Manual install** — Place `OathforgeNoLimitBuild.dll` in `BepInEx/plugins`.
+
+Keep only one copy of the mod. GitHub's **Download ZIP** contains the source code. Follow the [build guide](BUILD.md) to create the installable package.
+
+**Multiplayer** — Install the same version on the server or host and every player's client. An unmodded owner can apply normal collapse rules.
 
 **Before removing the mod**, back up your world and reinforce long spans and tall builds. They can collapse when ordinary structural limits return.
 
