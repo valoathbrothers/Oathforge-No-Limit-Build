@@ -1,6 +1,6 @@
 <img align="right" src="art/icon.png" width="144" alt="A mead hall standing on one post">
 
-# Oathforge No Limit Build
+# OathforgeNoLimitBuild
 
 **One post. An entire mead hall.** Build over a fjord, up through the pines, or out from a cliff. Every connected beam stays blue under the hammer. Cut the last support and the detached section comes down.
 
@@ -15,7 +15,7 @@ The effect is automatic on new and existing player builds. World-generated ruins
 ## Install
 
 1. Install BepInExPack Valheim 5.4.2360.
-2. With the game closed, import the mod package in your manager or put the compiled `OathforgeNoLimitBuild.dll` in `BepInEx/plugins`. GitHub's **Download ZIP** contains source files. To create the installable ZIP, follow the [build guide](BUILD.md).
+2. With Valheim closed, import `OathforgeNoLimitBuild-1.0.0.zip` in your mod manager or put `OathforgeNoLimitBuild.dll` in `BepInEx/plugins`. Keep only one copy of the mod. GitHub's **Download ZIP** contains source files. To create the installable ZIP, follow the [build guide](BUILD.md).
 3. For shared worlds, install the same version on the server or host and every player's client. An unmodded owner can apply normal collapse rules.
 
 **Before removing the mod**, back up your world and reinforce long spans and tall builds. They can collapse when ordinary structural limits return.

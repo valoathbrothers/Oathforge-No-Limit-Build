@@ -1,4 +1,4 @@
-# Build Oathforge No Limit Build 1.0.0
+# Build OathforgeNoLimitBuild 1.0.0
 
 ## Requirements
 
@@ -27,7 +27,7 @@ Use `-Csc` to select a different Roslyn compiler. With no switches the script bu
 | Output | Purpose |
 | --- | --- |
 | `build/OathforgeNoLimitBuild.dll` | Manual installation |
-| `dist/Oathforge_No_Limit_Build-1.0.0.zip` | Mod manager or Thunderstore |
+| `dist/OathforgeNoLimitBuild-1.0.0.zip` | Mod manager or Thunderstore |
 | `build/CheckSupport.exe` | Test runner only. Keep it outside the game. |
 
 The install ZIP contains the DLL under `BepInEx/plugins` and four root files. The package builder uses [THUNDERSTORE.md](THUNDERSTORE.md) as the player-facing README.
@@ -49,4 +49,4 @@ These SHA-256 values identify the reviewed build. Different compilers or local r
 | File | SHA-256 |
 | --- | --- |
 | `OathforgeNoLimitBuild.dll` | `01BA2776047C143CD42CDF1C5394882A73AB88DC2D8FE471BE5D8C74F8E0E25D` |
-| `Oathforge_No_Limit_Build-1.0.0.zip` | `122B3CFBE339C54EB122CD8EF68A0545777218D9AAE06A57B3834E627FE59F7F` |
+| `OathforgeNoLimitBuild-1.0.0.zip` | `5626F4A42E2D0643445315F903B07230F6DBCE24B83778160744164DA2C3A7A1` |

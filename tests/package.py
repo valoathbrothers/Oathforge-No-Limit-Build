@@ -15,7 +15,7 @@ files = {
     'BepInEx/plugins/OathforgeNoLimitBuild.dll': root / 'build' / 'OathforgeNoLimitBuild.dll',
 }
 manifest = json.loads(files['manifest.json'].read_bytes())
-if manifest['name'] != 'Oathforge_No_Limit_Build' or manifest['website_url'] != 'https://github.com/valoathbrothers/Oathforge-No-Limit-Build':
+if manifest['name'] != 'OathforgeNoLimitBuild' or manifest['website_url'] != 'https://github.com/valoathbrothers/Oathforge-No-Limit-Build':
     raise ValueError('Unexpected package name or source URL')
 if not (0 < len(manifest['description']) <= 250) or len(manifest['description'].splitlines()) != 1:
     raise ValueError('Invalid Thunderstore description')

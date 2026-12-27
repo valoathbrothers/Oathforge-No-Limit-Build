@@ -1,4 +1,4 @@
-# Oathforge No Limit Build
+# OathforgeNoLimitBuild
 
 **One post can hold up an entire mead hall.**
 
@@ -15,7 +15,7 @@ Build a watchtower above the pines, hang a longhouse off a cliff, or bridge a fj
 
 ## Installation
 
-Install **BepInExPack Valheim** and **Oathforge No Limit Build** with your mod manager. For manual installation, close Valheim and place `OathforgeNoLimitBuild.dll` in `BepInEx/plugins`. Keep one copy. No other Oathforge mod is required.
+Install **BepInExPack Valheim** and **OathforgeNoLimitBuild** with your mod manager. For manual installation, close Valheim and place `OathforgeNoLimitBuild.dll` in `BepInEx/plugins`. Keep one copy. No other Oathforge mod is required.
 
 For shared worlds, use the same version on the host or dedicated server and every player's client. An unmodded owner can apply normal collapse rules. The mod doesn't enforce matching versions.
 
